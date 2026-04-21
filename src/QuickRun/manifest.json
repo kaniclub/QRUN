@@ -1,0 +1,10 @@
+{
+  "Name": "QuickRun",
+  "Author": "kaniclub",
+  "Version": "1.0.0",
+  "Description": "Automatically dash after moving in the same direction for a short time.",
+  "UniqueID": "kaniclub.QuickRun",
+  "EntryDll": "QuickRun.dll",
+  "MinimumApiVersion": "4.1.0",
+  "UpdateKeys": [ "Nexus:45220" ]
+}

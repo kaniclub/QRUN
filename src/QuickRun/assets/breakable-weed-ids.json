@@ -1,0 +1,41 @@
+{
+  "source": [
+    "StardewValley.GameLocation.getWeedForSeason",
+    "StardewValley.Object.cutWeed",
+    "StardewValley.Object.IsWeeds"
+  ],
+  "qualifiedItemIds": [
+    "(O)313",
+    "(O)314",
+    "(O)315",
+    "(O)316",
+    "(O)317",
+    "(O)318",
+    "(O)319",
+    "(O)320",
+    "(O)321",
+    "(O)674",
+    "(O)675",
+    "(O)676",
+    "(O)677",
+    "(O)678",
+    "(O)679",
+    "(O)784",
+    "(O)785",
+    "(O)786",
+    "(O)792",
+    "(O)793",
+    "(O)794",
+    "(O)882",
+    "(O)883",
+    "(O)884",
+    "GreenRainWeeds0",
+    "GreenRainWeeds1",
+    "GreenRainWeeds2",
+    "GreenRainWeeds3",
+    "GreenRainWeeds4",
+    "GreenRainWeeds5",
+    "GreenRainWeeds6",
+    "GreenRainWeeds7"
+  ]
+}
